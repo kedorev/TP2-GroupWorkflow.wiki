@@ -22,6 +22,8 @@ Lien de l'api utilisé : https://www.omdbapi.com/
 
 Utilisation de bootstrap pour faciliter le responsive. 
 
+Utilisation d'Ajax et JQuery.
+
 ## TODO : 
 
 Revoir le positionnement pour les ecrans de petites tailles.
