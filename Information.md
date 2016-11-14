@@ -25,3 +25,4 @@ Utilisation de bootstrap pour faciliter le responsive.
 ## TODO : 
 
 Revoir le positionnement pour les ecrans de petites tailles.
+
